@@ -47,12 +47,16 @@ for unlabeled coverage/frequency statistics; test labels are never read.
 
 ## Running the selectors
 
-All paths must be supplied from the local environment. No workstation paths,
-logs, checkpoints, raw datasets, or external resource files are included here.
-The Chinese entry point accepts `--source_dirs`, `--train_raw_dir`, and
-`--output_dir`. The English entry point accepts `--external_source_dir`,
-`--corpus_dirs`, `--glove_path`, and `--output_dir`. These inputs must remain
-outside the public release.
+## Running the Selectors
 
-The published six text files are the final scoring lexicons. Runtime-only
-anchor and evidence-cap files are not included in the three-table release.
+All paths should be supplied through the local environment. The Chinese entry 
+point accepts `--source_dirs`, `--train_raw_dir`, and `--output_dir`. The English
+entry point accepts `--external_source_dir`, `--corpus_dirs`, `--glove_path`,
+and `--output_dir`.
+
+The selectors use the supplied lexical resources and corpus directories as inputs
+and write the generated lexicons to `--output_dir`. Logs, checkpoints, and intermediate
+files are stored according to the configured output paths.
+
+The six text files are the final scoring lexicons. Anchor and evidence-cap files are
+runtime files generated when required by the selected configuration.
