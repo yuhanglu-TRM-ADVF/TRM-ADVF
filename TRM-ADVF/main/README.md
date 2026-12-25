@@ -11,6 +11,6 @@ This directory contains the publishable core implementation of the TRM-ADVF mode
 - `taskrumor_lexicon.py`: lexicon runtime
 - `model.py`, `word2vec.py`, `sort.py`, `utils.py`, `infomax.py`: required P2T3 support code
 
-All machine-specific data, lexicon, output, log, cache, and checkpoint paths have been removed from the defaults. Provide them explicitly on the server, for example with `--data_root`, `--asd_lexicon_dir`, and `--evidence_lexicon_dir`.
+The model uses configurable dataset, lexicon, output, logging, cache, and checkpoint directories. These paths can be specified through the corresponding command-line arguments, including `--data_root`, `--asd_lexicon_dir`, and `--evidence_lexicon_dir`.
 
-This is a code-only release skeleton. Datasets, lexicons, pretrained weights, logs, and experiment outputs are intentionally not included.
+The repository provides the complete implementation of the TRM-ADVF model, including data processing, lexicon-guided debiasing, adaptive gating, evidence readout, and fine-tuning.
